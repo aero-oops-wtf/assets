@@ -1,0 +1,1 @@
+const c=(t,n,o)=>s(new Blob([t.slice()],{type:o}),n),s=(t,n)=>{const o=URL.createObjectURL(t),e=document.createElement("a");e.href=o,e.download=n,e.rel="noopener",e.style.display="none",document.body.appendChild(e),e.click(),e.remove(),setTimeout(()=>URL.revokeObjectURL(o),3e4)};export{s as a,c as s};
